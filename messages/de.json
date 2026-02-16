@@ -1,0 +1,317 @@
+{
+  "Common": {
+    "loading": "Wird geladen...",
+    "error": "Ein Fehler ist aufgetreten",
+    "back": "Zurueck",
+    "search": "Suchen",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Loeschen",
+    "edit": "Bearbeiten",
+    "create": "Erstellen",
+    "close": "Schliessen",
+    "confirm": "Bestaetigen",
+    "yes": "Ja",
+    "no": "Nein",
+    "or": "oder",
+    "all": "Alle",
+    "none": "Keine",
+    "more": "Mehr",
+    "less": "Weniger",
+    "showAll": "Alle anzeigen",
+    "noResults": "Keine Ergebnisse gefunden",
+    "results": "Ergebnisse",
+    "filters": "Filter",
+    "sortBy": "Sortieren nach",
+    "resetFilters": "Filter zuruecksetzen",
+    "share": "Teilen",
+    "print": "Drucken",
+    "download": "Herunterladen",
+    "contactUs": "Kontaktieren Sie uns"
+  },
+  "Header": {
+    "home": "Startseite",
+    "vehicles": "Fahrzeuge",
+    "services": "Dienstleistungen",
+    "contact": "Kontakt",
+    "depotVente": "Kommissionsverkauf",
+    "reprise": "Inzahlungnahme",
+    "mandat": "Suchauftrag",
+    "financement": "Finanzierung"
+  },
+  "Footer": {
+    "copyright": "\u00a9 2026 Hamilton Automobile AG",
+    "poweredBy": "Betrieben von Beazy",
+    "navigation": "Navigation",
+    "services": "Dienstleistungen",
+    "contact": "Kontakt",
+    "followUs": "Folgen Sie uns",
+    "hours": "Oeffnungszeiten",
+    "mondayFriday": "Montag - Freitag: 9:00 - 18:30",
+    "saturday": "Samstag: 10:00 - 17:00",
+    "sunday": "Sonntag: Geschlossen"
+  },
+  "Home": {
+    "hero": {
+      "overline": "HAMILTON AUTOMOBILE AG",
+      "title": "Don't Dream it, Drive it",
+      "subtitle": "Willkommen bei Hamilton Automobile AG, Ihrem Spezialisten fuer Prestigefahrzeuge in der Schweiz. Entdecken Sie eine exklusive Auswahl an aussergewoehnlichen Automobilen, sorgfaeltig ausgewaehlt fuer die anspruchsvollsten Liebhaber.",
+      "cta": "Unsere Kollektion entdecken",
+      "ctaContact": "Kontaktieren Sie uns"
+    },
+    "latestArrivals": {
+      "title": "Neueste Zugaenge",
+      "subtitle": "Entdecken Sie die zuletzt hinzugefuegten Fahrzeuge in unserem Bestand",
+      "viewAll": "Alle Fahrzeuge anzeigen"
+    },
+    "services": {
+      "title": "Unsere Dienstleistungen",
+      "subtitle": "Massgeschneiderte Begleitung fuer jede Phase Ihres Automobilprojekts",
+      "sale": {
+        "title": "Verkauf",
+        "description": "Entdecken Sie unsere Auswahl an Prestigefahrzeugen, die gruendlich geprueft und zertifiziert wurden. Jedes Fahrzeug in unserem Bestand entspricht den hoechsten Qualitaets- und Leistungsstandards."
+      },
+      "consignment": {
+        "title": "Kommissionsverkauf",
+        "description": "Vertrauen Sie uns den Verkauf Ihres Fahrzeugs an. Wir kuemmern uns um die Praesentation, Vermarktung und Verhandlung, um Ihnen die bestmoeglichen Verkaufsbedingungen zu garantieren."
+      },
+      "tradeIn": {
+        "title": "Inzahlungnahme",
+        "description": "Profitieren Sie von einer fairen und transparenten Bewertung Ihres aktuellen Fahrzeugs. Unser Team unterbreitet Ihnen ein wettbewerbsfaehiges Angebot, um den Erwerb Ihres naechsten Fahrzeugs zu erleichtern."
+      },
+      "mandate": {
+        "title": "Suchauftrag",
+        "description": "Sie suchen ein bestimmtes Modell? Erteilen Sie uns einen Suchauftrag und lassen Sie unsere Experten den europaeischen Markt durchsuchen, um Ihr Traumfahrzeug zu finden."
+      },
+      "financing": {
+        "title": "Finanzierung",
+        "description": "Profitieren Sie von flexiblen und individuellen Finanzierungsloesungen, die auf Ihre Situation zugeschnitten sind. Leasing, Kredit oder Barzahlung \u2013 wir finden die passende Loesung fuer Sie."
+      },
+      "learnMore": "Mehr erfahren"
+    },
+    "about": {
+      "title": "Ueber uns",
+      "description": "Seit 2015 ist Hamilton Automobile AG in Rennaz ansaessig, im Herzen der Waadtlaender Riviera in der Schweiz. Unsere Leidenschaft fuer aussergewoehnliche Automobile treibt uns taeglich an, die schoensten Fahrzeuge auf dem europaeischen Markt zu finden. Unser Spezialistenteam begleitet Sie mit Professionalitaet und Transparenz, vom ersten Besuch bis zur Auslieferung Ihres Fahrzeugs."
+    },
+    "virtualTour": {
+      "title": "Virtuelle Showroom-Tour",
+      "subtitle": "Erkunden Sie unseren Ausstellungsraum in einer 360\u00b0-Ansicht, als waeren Sie vor Ort",
+      "cta": "Virtuelle Tour starten"
+    }
+  },
+  "Vehicles": {
+    "catalog": {
+      "title": "Unsere Fahrzeuge",
+      "subtitle": "Durchstoebern Sie unsere Kollektion von Prestigefahrzeugen",
+      "noVehicles": "Kein Fahrzeug entspricht Ihren Suchkriterien",
+      "loadMore": "Weitere Fahrzeuge laden"
+    },
+    "filters": {
+      "brand": "Marke",
+      "model": "Modell",
+      "year": "Jahrgang",
+      "yearFrom": "Jahrgang ab",
+      "yearTo": "Jahrgang bis",
+      "price": "Preis",
+      "priceFrom": "Preis ab",
+      "priceTo": "Preis bis",
+      "mileage": "Kilometerstand",
+      "mileageFrom": "Km ab",
+      "mileageTo": "Km bis",
+      "fuel": "Treibstoff",
+      "transmission": "Getriebe",
+      "power": "Leistung",
+      "color": "Farbe",
+      "category": "Kategorie",
+      "bodyType": "Karosserieform",
+      "status": "Verfuegbarkeit",
+      "moreFilters": "Weitere Filter",
+      "allBrands": "Alle Marken"
+    },
+    "sort": {
+      "newest": "Neueste zuerst",
+      "priceAsc": "Preis aufsteigend",
+      "priceDesc": "Preis absteigend",
+      "mileageAsc": "Kilometerstand aufsteigend",
+      "yearDesc": "Jahrgang: Neueste"
+    },
+    "status": {
+      "inStock": "Verfuegbar",
+      "reserved": "Reserviert",
+      "sold": "Verkauft",
+      "new": "Neu"
+    },
+    "fuel": {
+      "petrol": "Benzin",
+      "diesel": "Diesel",
+      "hybrid": "Hybrid",
+      "pluginHybrid": "Plug-in-Hybrid",
+      "electric": "Elektrisch"
+    },
+    "transmission": {
+      "manual": "Schaltgetriebe",
+      "automatic": "Automatik",
+      "semiAuto": "Halbautomatik"
+    },
+    "detail": {
+      "specs": "Technische Daten",
+      "options": "Optionen und Ausstattung",
+      "description": "Beschreibung",
+      "contactForVehicle": "Kontaktieren Sie uns zu diesem Fahrzeug",
+      "shareVehicle": "Dieses Fahrzeug teilen",
+      "printSheet": "Fahrzeugblatt drucken",
+      "virtualTour": "360\u00b0 Virtuelle Tour",
+      "gallery": "Fotogalerie",
+      "mileage": "Kilometerstand",
+      "year": "Jahrgang",
+      "power": "Leistung",
+      "hp": "PS",
+      "km": "km",
+      "doors": "Tueren",
+      "seats": "Sitze",
+      "firstRegistration": "Erste Inverkehrsetzung",
+      "exteriorColor": "Aussenfarbe",
+      "interiorColor": "Innenfarbe",
+      "interiorMaterial": "Innenmaterial",
+      "drivetrain": "Antrieb",
+      "engineSize": "Hubraum",
+      "topSpeed": "Hoechstgeschwindigkeit",
+      "acceleration": "0-100 km/h",
+      "co2": "CO2-Emissionen",
+      "consumption": "Verbrauch",
+      "negotiable": "Preis verhandelbar",
+      "vatIncluded": "MwSt. inbegriffen"
+    },
+    "categories": {
+      "sport": "Sport",
+      "prestige": "Prestige",
+      "suv": "SUV",
+      "berline": "Limousine",
+      "classique": "Klassiker",
+      "utilitaire": "Nutzfahrzeug"
+    }
+  },
+  "Services": {
+    "depotVente": {
+      "title": "Kommissionsverkauf",
+      "subtitle": "Verkaufen Sie Ihr Fahrzeug in aller Ruhe",
+      "description": "Unser Kommissionsverkauf-Service ermoeglicht es Ihnen, den Verkauf Ihres Fahrzeugs unseren Experten anzuvertrauen. Wir uebernehmen den gesamten Prozess: professionelle Bewertung, hochwertige Fotografie, Veroeffentlichung auf unseren Plattformen, Besichtigungen und Verhandlungen. Ihr Fahrzeug wird in unserem Showroom in Rennaz ausgestellt und profitiert von unserem Netzwerk qualifizierter Kunden in ganz Europa.",
+      "heroDescription": "Unser Kommissionsverkauf-Service ermöglicht es Ihnen, den Verkauf Ihres Fahrzeugs unseren Experten anzuvertrauen. Wir übernehmen den gesamten Prozess, von der ersten Bewertung bis zur Vertragsunterzeichnung.",
+      "section1Title": "Professionelle Bewertung",
+      "section1Description": "Jedes Fahrzeug, das Hamilton Automobile AG anvertraut wird, wird von unseren Experten sorgfältig bewertet. Wir analysieren den Gesamtzustand, die Wartungshistorie und Markttrends.",
+      "section2Title": "Premium-Präsentation",
+      "section2Description": "Ihr Fahrzeug verdient eine Präsentation, die seinem Niveau gerecht wird. Unser Team erstellt professionelle Fotos, verfasst ein detailliertes technisches Datenblatt und hebt jeden Vorzug hervor.",
+      "section3Title": "Verhandlung und Verkauf",
+      "section3Description": "Hamilton Automobile AG verwaltet alle Interaktionen mit potenziellen Käufern: Organisation von Besichtigungen, Probefahrten, Verhandlungen und Verwaltungsformalitäten.",
+      "advantages": "Unsere Vorteile",
+      "process": "So funktioniert es",
+      "cta": "Kontaktieren Sie uns fuer einen Kommissionsverkauf",
+      "ctaTitle": "Vertrauen Sie uns Ihr Fahrzeug an",
+      "ctaDescription": "Kontaktieren Sie unser Team, um den Kommissionsverkauf Ihres Fahrzeugs zu besprechen. Kostenlose und unverbindliche Schätzung.",
+      "ctaButton": "Kontaktieren Sie uns"
+    },
+    "reprise": {
+      "title": "Inzahlungnahme",
+      "subtitle": "Wir kaufen Ihr Fahrzeug",
+      "description": "Sie moechten Ihr Fahrzeug schnell verkaufen? Hamilton Automobile AG bietet Ihnen einen Inzahlungnahme-Service mit transparenter Bewertung und einem fairen Angebot basierend auf den aktuellen Marktbedingungen. Vereinfachen Sie den Uebergang zu Ihrem naechsten Fahrzeug dank unserer professionellen Inzahlungnahme.",
+      "heroDescription": "Sie möchten Ihr Fahrzeug wechseln? Hamilton Automobile AG bietet Ihnen einen professionellen Inzahlungnahme-Service mit transparenter Bewertung und wettbewerbsfähigem Angebot.",
+      "section1Title": "Transparente Bewertung",
+      "section1Description": "Unser Bewertungsprozess basiert auf einer methodischen Analyse Ihres Fahrzeugs. Unsere Experten prüfen den mechanischen Zustand, die Karosserie und die vollständige Wartungshistorie.",
+      "section2Title": "Wettbewerbsfähiges Angebot",
+      "section2Description": "Dank unserer permanenten Marktbeobachtung im Prestige-Automobilsegment sind wir in der Lage, Ihnen ein Inzahlungnahme-Angebot zu unterbreiten, das den aktuellen Marktwerten entspricht.",
+      "section3Title": "Vereinfachter Erwerb",
+      "section3Description": "Die Inzahlungnahme Ihres Fahrzeugs fügt sich nahtlos in den Kaufprozess Ihres nächsten Automobils ein. Der Betrag wird direkt vom Preis Ihres neuen Fahrzeugs abgezogen.",
+      "cta": "Bewertung anfordern",
+      "ctaTitle": "Eine Bewertung erhalten",
+      "ctaDescription": "Kontaktieren Sie unser Team für eine kostenlose Bewertung Ihres Fahrzeugs. Unverbindlich und vertraulich.",
+      "ctaButton": "Bewertung anfordern"
+    },
+    "mandat": {
+      "title": "Suchauftrag",
+      "subtitle": "Wir finden Ihr Traumauto",
+      "description": "Sie haben ein bestimmtes Modell im Kopf, das unauffindbar bleibt? Unser Team stellt seine Expertise und sein europaeisches Netzwerk in Ihren Dienst, um genau das Fahrzeug zu finden, das Sie suchen \u2013 in der gewuenschten Konfiguration und im gewuenschten Zustand. Ein massgeschneiderter Service fuer die anspruchsvollsten Liebhaber.",
+      "heroDescription": "Sie haben ein bestimmtes Modell im Kopf, das unauffindbar bleibt? Unser Team stellt seine Expertise und sein europäisches Netzwerk in Ihren Dienst.",
+      "section1Title": "Definition Ihrer Kriterien",
+      "section1Description": "Alles beginnt mit einem ausführlichen Gespräch, um Ihre Erwartungen bis ins kleinste Detail zu verstehen. Marke, Modell, Motor, Farbe, Ausstattung, maximale Kilometerleistung und Budget.",
+      "section2Title": "Suche auf dem europäischen Markt",
+      "section2Description": "Dank unseres Netzwerks vertrauenswürdiger Partner in ganz Europa haben wir Zugang zu einem deutlich größeren Bestand als dem Schweizer Markt.",
+      "section3Title": "Schlüsselfertige Lieferung",
+      "section3Description": "Sobald das ideale Fahrzeug gefunden ist, übernimmt Hamilton Automobile AG alle Schritte: Verhandlung, technische Inspektion, Importformalitäten und sicheren Transport.",
+      "cta": "Anfrage einreichen",
+      "ctaTitle": "Eine Suche starten",
+      "ctaDescription": "Beschreiben Sie uns Ihr Traumfahrzeug. Unser Team macht sich sofort auf die Suche nach dem perfekten Exemplar für Sie.",
+      "ctaButton": "Anfrage einreichen"
+    },
+    "financement": {
+      "title": "Finanzierung",
+      "subtitle": "Massgeschneiderte Finanzierungsloesungen",
+      "description": "Hamilton Automobile AG arbeitet mit den fuehrenden Schweizer Finanzinstituten zusammen, um Ihnen vorteilhafte Finanzierungskonditionen anzubieten. Ob Leasing, Kredit oder Barzahlung \u2013 wir erarbeiten gemeinsam die optimale Loesung fuer Ihr Vorhaben.",
+      "heroDescription": "Hamilton Automobile AG arbeitet mit führenden Schweizer Finanzinstituten zusammen, um Ihnen vorteilhafte, auf Ihr Projekt zugeschnittene Finanzierungskonditionen anzubieten.",
+      "section1Title": "Massgeschneiderte Lösungen",
+      "section1Description": "Jedes Automobilprojekt ist einzigartig. Wir analysieren Ihre Situation, um Ihnen die passendste Formel anzubieten: Leasing, klassischer Kredit, Ballonfinanzierung oder Barzahlung.",
+      "section2Title": "Vertrauenswürdige Partner",
+      "section2Description": "Wir arbeiten mit den renommiertesten Bankinstituten der Schweiz zusammen. Diese Partnerschaften ermöglichen es uns, Vorzugszinsen und vorteilhafte Konditionen für Sie auszuhandeln.",
+      "section3Title": "Umfassende Begleitung",
+      "section3Description": "Von der ersten Simulation bis zur Vertragsunterzeichnung begleitet unser Team Sie bei jedem Schritt des Finanzierungsprozesses. Völlige Transparenz, keine versteckten Kosten.",
+      "options": {
+        "cash": "Barzahlung",
+        "leasing": "Leasing",
+        "credit": "Kredit"
+      },
+      "cta": "Finanzierungsoptionen besprechen",
+      "ctaTitle": "Besprechen Sie Ihre Finanzierung",
+      "ctaDescription": "Kontaktieren Sie uns für eine individuelle Simulation. Unser Team bietet Ihnen die besten Finanzierungslösungen.",
+      "ctaButton": "Kontaktieren Sie uns"
+    }
+  },
+  "Contact": {
+    "title": "Kontaktieren Sie uns",
+    "subtitle": "Unser Team steht Ihnen gerne zur Verfuegung",
+    "form": {
+      "name": "Vollstaendiger Name",
+      "email": "Email",
+      "phone": "Telefon",
+      "message": "Nachricht",
+      "vehicleReference": "Betreffendes Fahrzeug",
+      "selectVehicle": "Fahrzeug auswaehlen (optional)",
+      "privacy": "Ich akzeptiere die Datenschutzerklaerung",
+      "subject": "Betreff",
+      "subjectPlaceholder": "Betreff auswählen",
+      "subjectOptions": {
+        "information": "Informationsanfrage",
+        "testDrive": "Probefahrt",
+        "consignment": "Kommissionsverkauf",
+        "tradeIn": "Inzahlungnahme",
+        "mandate": "Suchauftrag",
+        "financing": "Finanzierung",
+        "other": "Andere"
+      },
+      "submit": "Absenden",
+      "sending": "Wird gesendet...",
+      "success": "Vielen Dank fuer Ihre Nachricht! Unser Team wird sich schnellstmoeglich bei Ihnen melden.",
+      "successTitle": "Nachricht gesendet",
+      "error": "Ein Fehler ist aufgetreten. Bitte versuchen Sie es spaeter erneut."
+    },
+    "info": {
+      "title": "Informationen",
+      "address": "Adresse",
+      "phone": "Telefon",
+      "email": "Email",
+      "hours": "Oeffnungszeiten"
+    }
+  },
+  "Metadata": {
+    "home": {
+      "title": "Hamilton Automobile AG | Prestigefahrzeuge in der Schweiz",
+      "description": "Hamilton Automobile AG, Ihr Spezialist fuer Luxus- und Prestigefahrzeuge in Rennaz, Schweiz. Entdecken Sie unsere exklusive Auswahl an aussergewoehnlichen Automobilen, Kommissionsverkauf, Inzahlungnahme und Finanzierung."
+    },
+    "vehicles": {
+      "title": "Unsere Fahrzeuge | Hamilton Automobile AG",
+      "description": "Durchstoebern Sie unsere Kollektion von Prestigefahrzeugen: Sportwagen, Luxuslimousinen, Premium-SUVs und Klassiker. Alle Fahrzeuge sind gruendlich geprueft und zertifiziert."
+    },
+    "contact": {
+      "title": "Kontakt | Hamilton Automobile AG",
+      "description": "Kontaktieren Sie Hamilton Automobile AG in Rennaz, Schweiz. Unser Spezialistenteam steht Ihnen zur Verfuegung, um Sie bei Ihrem Automobilprojekt zu begleiten."
+    }
+  }
+}

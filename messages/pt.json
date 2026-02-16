@@ -1,0 +1,317 @@
+{
+  "Common": {
+    "loading": "A carregar...",
+    "error": "Ocorreu um erro",
+    "back": "Voltar",
+    "search": "Pesquisar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Criar",
+    "close": "Fechar",
+    "confirm": "Confirmar",
+    "yes": "Sim",
+    "no": "Nao",
+    "or": "ou",
+    "all": "Todos",
+    "none": "Nenhum",
+    "more": "Mais",
+    "less": "Menos",
+    "showAll": "Mostrar tudo",
+    "noResults": "Nenhum resultado encontrado",
+    "results": "resultados",
+    "filters": "Filtros",
+    "sortBy": "Ordenar por",
+    "resetFilters": "Repor filtros",
+    "share": "Partilhar",
+    "print": "Imprimir",
+    "download": "Descarregar",
+    "contactUs": "Contacte-nos"
+  },
+  "Header": {
+    "home": "Inicio",
+    "vehicles": "Veiculos",
+    "services": "Servicos",
+    "contact": "Contacto",
+    "depotVente": "Consignacao",
+    "reprise": "Retoma",
+    "mandat": "Pesquisa por mandato",
+    "financement": "Financiamento"
+  },
+  "Footer": {
+    "copyright": "\u00a9 2026 Hamilton Automobile AG",
+    "poweredBy": "Desenvolvido por Beazy",
+    "navigation": "Navegacao",
+    "services": "Servicos",
+    "contact": "Contacto",
+    "followUs": "Siga-nos",
+    "hours": "Horario de funcionamento",
+    "mondayFriday": "Segunda - Sexta: 9h00 - 18h30",
+    "saturday": "Sabado: 10h00 - 17h00",
+    "sunday": "Domingo: Encerrado"
+  },
+  "Home": {
+    "hero": {
+      "overline": "HAMILTON AUTOMOBILE AG",
+      "title": "Don't Dream it, Drive it",
+      "subtitle": "Bem-vindo a Hamilton Automobile AG, o seu especialista em veiculos de prestigio na Suica. Descubra uma selecao exclusiva de automoveis de excecao, cuidadosamente escolhidos para os entusiastas mais exigentes.",
+      "cta": "Descubra a nossa colecao",
+      "ctaContact": "Contacte-nos"
+    },
+    "latestArrivals": {
+      "title": "Ultimas chegadas",
+      "subtitle": "Descubra os veiculos adicionados recentemente ao nosso inventario",
+      "viewAll": "Ver todos os veiculos"
+    },
+    "services": {
+      "title": "Os nossos servicos",
+      "subtitle": "Acompanhamento personalizado em cada etapa do seu projeto automovel",
+      "sale": {
+        "title": "Venda",
+        "description": "Explore a nossa selecao de veiculos de prestigio, rigorosamente inspecionados e certificados. Cada automovel do nosso inventario corresponde aos mais elevados padroes de qualidade e desempenho."
+      },
+      "consignment": {
+        "title": "Consignacao",
+        "description": "Confie-nos a venda do seu veiculo. Tratamos da apresentacao, promocao e negociacao para lhe garantir as melhores condicoes de venda."
+      },
+      "tradeIn": {
+        "title": "Retoma",
+        "description": "Beneficie de uma avaliacao justa e transparente do seu veiculo atual. A nossa equipa propoe-lhe uma oferta de retoma competitiva para facilitar a aquisicao do seu proximo automovel."
+      },
+      "mandate": {
+        "title": "Pesquisa por mandato",
+        "description": "Procura um modelo especifico? Confie-nos o seu mandato de pesquisa e deixe os nossos especialistas percorrer o mercado europeu para encontrar o veiculo dos seus sonhos."
+      },
+      "financing": {
+        "title": "Financiamento",
+        "description": "Aproveite solucoes de financiamento flexiveis e personalizadas, adaptadas a sua situacao. Leasing, credito ou pagamento a pronto, encontramos a formula ideal para si."
+      },
+      "learnMore": "Saber mais"
+    },
+    "about": {
+      "title": "Sobre nos",
+      "description": "Desde 2015, a Hamilton Automobile AG esta sediada em Rennaz, no coracao da Riviera de Vaud, na Suica. A nossa paixao por automoveis de excecao leva-nos todos os dias a procurar os mais belos veiculos do mercado europeu. A nossa equipa de especialistas acompanha-o com profissionalismo e transparencia, desde a primeira visita ate a entrega do seu veiculo."
+    },
+    "virtualTour": {
+      "title": "Visita virtual ao showroom",
+      "subtitle": "Explore o nosso espaco de exposicao numa experiencia imersiva a 360\u00b0, como se estivesse presente",
+      "cta": "Iniciar a visita virtual"
+    }
+  },
+  "Vehicles": {
+    "catalog": {
+      "title": "Os nossos veiculos",
+      "subtitle": "Explore a nossa colecao de veiculos de prestigio",
+      "noVehicles": "Nenhum veiculo corresponde aos seus criterios de pesquisa",
+      "loadMore": "Carregar mais veiculos"
+    },
+    "filters": {
+      "brand": "Marca",
+      "model": "Modelo",
+      "year": "Ano",
+      "yearFrom": "Ano de",
+      "yearTo": "Ano ate",
+      "price": "Preco",
+      "priceFrom": "Preco de",
+      "priceTo": "Preco ate",
+      "mileage": "Quilometragem",
+      "mileageFrom": "Km de",
+      "mileageTo": "Km ate",
+      "fuel": "Combustivel",
+      "transmission": "Transmissao",
+      "power": "Potencia",
+      "color": "Cor",
+      "category": "Categoria",
+      "bodyType": "Carrocaria",
+      "status": "Disponibilidade",
+      "moreFilters": "Mais filtros",
+      "allBrands": "Todas as marcas"
+    },
+    "sort": {
+      "newest": "Mais recentes",
+      "priceAsc": "Preco crescente",
+      "priceDesc": "Preco decrescente",
+      "mileageAsc": "Quilometragem crescente",
+      "yearDesc": "Ano: mais recentes"
+    },
+    "status": {
+      "inStock": "Disponivel",
+      "reserved": "Reservado",
+      "sold": "Vendido",
+      "new": "Novo"
+    },
+    "fuel": {
+      "petrol": "Gasolina",
+      "diesel": "Diesel",
+      "hybrid": "Hibrido",
+      "pluginHybrid": "Hibrido plug-in",
+      "electric": "Eletrico"
+    },
+    "transmission": {
+      "manual": "Manual",
+      "automatic": "Automatica",
+      "semiAuto": "Semiautomatica"
+    },
+    "detail": {
+      "specs": "Ficha tecnica",
+      "options": "Opcoes e equipamento",
+      "description": "Descricao",
+      "contactForVehicle": "Contacte-nos sobre este veiculo",
+      "shareVehicle": "Partilhar este veiculo",
+      "printSheet": "Imprimir ficha do veiculo",
+      "virtualTour": "Visita virtual 360\u00b0",
+      "gallery": "Galeria de fotos",
+      "mileage": "Quilometragem",
+      "year": "Ano",
+      "power": "Potencia",
+      "hp": "cv",
+      "km": "km",
+      "doors": "portas",
+      "seats": "lugares",
+      "firstRegistration": "Primeira matricula",
+      "exteriorColor": "Cor exterior",
+      "interiorColor": "Cor interior",
+      "interiorMaterial": "Material interior",
+      "drivetrain": "Tracao",
+      "engineSize": "Cilindrada",
+      "topSpeed": "Velocidade maxima",
+      "acceleration": "0-100 km/h",
+      "co2": "Emissoes de CO2",
+      "consumption": "Consumo",
+      "negotiable": "Preco negociavel",
+      "vatIncluded": "IVA incluido"
+    },
+    "categories": {
+      "sport": "Sport",
+      "prestige": "Prestige",
+      "suv": "SUV",
+      "berline": "Berlina",
+      "classique": "Classico",
+      "utilitaire": "Utilitario"
+    }
+  },
+  "Services": {
+    "depotVente": {
+      "title": "Consignacao",
+      "subtitle": "Venda o seu veiculo com toda a tranquilidade",
+      "description": "O nosso servico de consignacao permite-lhe confiar a venda do seu veiculo aos nossos especialistas. Gerimos todo o processo: avaliacao profissional, fotografia de qualidade, publicacao nas nossas plataformas, gestao de visitas e negociacoes. O seu veiculo e exposto no nosso showroom em Rennaz e beneficia da nossa rede de clientes qualificados em toda a Europa.",
+      "heroDescription": "O nosso serviço de consignação permite-lhe confiar a venda do seu veículo aos nossos especialistas. Gerimos todo o processo, desde a avaliação inicial até à assinatura final.",
+      "section1Title": "Avaliação profissional",
+      "section1Description": "Cada veículo confiado à Hamilton Automobile AG é objeto de uma avaliação rigorosa pelos nossos especialistas. Analisamos o estado geral, o histórico de manutenção e as tendências do mercado.",
+      "section2Title": "Apresentação premium",
+      "section2Description": "O seu veículo merece uma apresentação à altura do seu nível. A nossa equipa realiza fotografias profissionais, redige uma ficha técnica detalhada e destaca cada ponto forte.",
+      "section3Title": "Negociação e venda",
+      "section3Description": "A Hamilton Automobile AG gere todas as interações com os potenciais compradores: organização de visitas, test drives, negociações e formalidades administrativas.",
+      "advantages": "As nossas vantagens",
+      "process": "Como funciona",
+      "cta": "Contacte-nos para uma consignacao",
+      "ctaTitle": "Confie-nos o seu veículo",
+      "ctaDescription": "Contacte a nossa equipa para discutir a consignação do seu veículo. Estimativa gratuita e sem compromisso.",
+      "ctaButton": "Contacte-nos"
+    },
+    "reprise": {
+      "title": "Retoma de veiculo",
+      "subtitle": "Compramos o seu veiculo",
+      "description": "Deseja vender o seu veiculo rapidamente? A Hamilton Automobile AG propoe-lhe um servico de retoma com avaliacao transparente e uma oferta justa baseada nas condicoes atuais do mercado. Simplifique a transicao para o seu proximo veiculo gracas ao nosso servico de retoma profissional.",
+      "heroDescription": "Deseja trocar de veículo? A Hamilton Automobile AG propõe-lhe um serviço de retoma profissional, baseado numa avaliação transparente e uma oferta competitiva.",
+      "section1Title": "Avaliação transparente",
+      "section1Description": "O nosso processo de avaliação baseia-se numa análise metódica do seu veículo. Os nossos especialistas examinam o estado mecânico, a carroçaria e o histórico completo de manutenção.",
+      "section2Title": "Oferta competitiva",
+      "section2Description": "Graças à nossa vigilância permanente do mercado automóvel de prestígio, estamos em posição de lhe propor uma oferta de retoma alinhada com os valores atuais do mercado.",
+      "section3Title": "Aquisição simplificada",
+      "section3Description": "A retoma do seu veículo integra-se naturalmente no processo de aquisição do seu próximo automóvel. O montante é deduzido diretamente do preço do seu novo veículo.",
+      "cta": "Obter uma estimativa de retoma",
+      "ctaTitle": "Obter uma estimativa",
+      "ctaDescription": "Entre em contacto com a nossa equipa para receber uma avaliação gratuita do seu veículo. Sem compromisso, com total confidencialidade.",
+      "ctaButton": "Solicitar uma estimativa"
+    },
+    "mandat": {
+      "title": "Pesquisa por mandato",
+      "subtitle": "Encontramos o carro dos seus sonhos",
+      "description": "Tem um modelo especifico em mente que continua por encontrar? A nossa equipa coloca a sua experiencia e rede europeia ao seu servico para localizar exatamente o veiculo que procura, na configuracao e no estado desejados. Um servico a medida para os entusiastas mais exigentes.",
+      "heroDescription": "Tem um modelo específico em mente que continua por encontrar? A nossa equipa coloca a sua experiência e rede europeia ao seu serviço.",
+      "section1Title": "Definição dos seus critérios",
+      "section1Description": "Tudo começa com uma entrevista aprofundada para compreender as suas expectativas nos mínimos detalhes. Marca, modelo, motorização, cor, equipamentos, quilometragem máxima e orçamento.",
+      "section2Title": "Pesquisa no mercado europeu",
+      "section2Description": "Graças à nossa rede de parceiros de confiança em toda a Europa, acedemos a um inventário muito mais amplo do que o mercado suíço.",
+      "section3Title": "Entrega chave na mão",
+      "section3Description": "Uma vez identificado o veículo ideal, a Hamilton Automobile AG encarrega-se de todos os passos: negociação, inspeção técnica, formalidades de importação e transporte seguro.",
+      "cta": "Submeter o seu pedido",
+      "ctaTitle": "Iniciar uma pesquisa",
+      "ctaDescription": "Descreva-nos o veículo dos seus sonhos. A nossa equipa parte imediatamente à procura do exemplar perfeito para si.",
+      "ctaButton": "Submeter o seu pedido"
+    },
+    "financement": {
+      "title": "Financiamento",
+      "subtitle": "Solucoes de financiamento a medida",
+      "description": "A Hamilton Automobile AG colabora com as principais instituicoes financeiras suicas para lhe propor condicoes de financiamento vantajosas. Quer opte por leasing, credito ou pagamento a pronto, elaboramos em conjunto a solucao mais adequada ao seu projeto.",
+      "heroDescription": "A Hamilton Automobile AG colabora com as principais instituições financeiras suíças para lhe propor condições de financiamento vantajosas adaptadas ao seu projeto.",
+      "section1Title": "Soluções personalizadas",
+      "section1Description": "Cada projeto automóvel é único. Analisamos a sua situação para lhe propor a fórmula mais adequada: leasing, crédito clássico, financiamento balão ou pagamento a pronto.",
+      "section2Title": "Parceiros de confiança",
+      "section2Description": "Trabalhamos com as instituições bancárias mais conceituadas da Suíça. Estas parcerias permitem-nos negociar taxas preferenciais e condições vantajosas para si.",
+      "section3Title": "Acompanhamento completo",
+      "section3Description": "Da simulação inicial à assinatura do contrato, a nossa equipa acompanha-o em cada etapa do processo de financiamento. Transparência total, sem custos ocultos.",
+      "options": {
+        "cash": "Pronto pagamento",
+        "leasing": "Leasing",
+        "credit": "Credito"
+      },
+      "cta": "Discutir opcoes de financiamento",
+      "ctaTitle": "Discutir o seu financiamento",
+      "ctaDescription": "Contacte-nos para uma simulação personalizada. A nossa equipa propõe-lhe as melhores soluções de financiamento.",
+      "ctaButton": "Contacte-nos"
+    }
+  },
+  "Contact": {
+    "title": "Contacte-nos",
+    "subtitle": "A nossa equipa esta inteiramente ao seu dispor",
+    "form": {
+      "name": "Nome completo",
+      "email": "Email",
+      "phone": "Telefone",
+      "message": "Mensagem",
+      "vehicleReference": "Veiculo de interesse",
+      "selectVehicle": "Selecionar um veiculo (opcional)",
+      "privacy": "Aceito a politica de privacidade",
+      "subject": "Assunto",
+      "subjectPlaceholder": "Selecionar um assunto",
+      "subjectOptions": {
+        "information": "Pedido de informação",
+        "testDrive": "Test drive",
+        "consignment": "Consignação",
+        "tradeIn": "Retoma",
+        "mandate": "Pesquisa por mandato",
+        "financing": "Financiamento",
+        "other": "Outro"
+      },
+      "submit": "Enviar",
+      "sending": "A enviar...",
+      "success": "Obrigado pela sua mensagem! A nossa equipa entrara em contacto consigo brevemente.",
+      "successTitle": "Mensagem enviada",
+      "error": "Ocorreu um erro. Por favor, tente novamente mais tarde."
+    },
+    "info": {
+      "title": "Informações",
+      "address": "Morada",
+      "phone": "Telefone",
+      "email": "Email",
+      "hours": "Horario de funcionamento"
+    }
+  },
+  "Metadata": {
+    "home": {
+      "title": "Hamilton Automobile AG | Veiculos de prestigio na Suica",
+      "description": "Hamilton Automobile AG, o seu especialista em veiculos de luxo e prestigio em Rennaz, Suica. Descubra a nossa selecao exclusiva de automoveis de excecao, consignacao, retoma e financiamento."
+    },
+    "vehicles": {
+      "title": "Os nossos veiculos | Hamilton Automobile AG",
+      "description": "Explore a nossa colecao de veiculos de prestigio: carros desportivos, berlinas de luxo, SUVs premium e carros classicos. Todos os veiculos sao rigorosamente inspecionados e certificados."
+    },
+    "contact": {
+      "title": "Contacto | Hamilton Automobile AG",
+      "description": "Contacte a Hamilton Automobile AG em Rennaz, Suica. A nossa equipa de especialistas esta ao seu dispor para o acompanhar no seu projeto automovel."
+    }
+  }
+}

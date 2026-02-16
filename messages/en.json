@@ -1,0 +1,317 @@
+{
+  "Common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "back": "Back",
+    "search": "Search",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "close": "Close",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "or": "or",
+    "all": "All",
+    "none": "None",
+    "more": "More",
+    "less": "Less",
+    "showAll": "Show all",
+    "noResults": "No results found",
+    "results": "results",
+    "filters": "Filters",
+    "sortBy": "Sort by",
+    "resetFilters": "Reset filters",
+    "share": "Share",
+    "print": "Print",
+    "download": "Download",
+    "contactUs": "Contact us"
+  },
+  "Header": {
+    "home": "Home",
+    "vehicles": "Vehicles",
+    "services": "Services",
+    "contact": "Contact",
+    "depotVente": "Consignment",
+    "reprise": "Trade-In",
+    "mandat": "Special Request",
+    "financement": "Financing"
+  },
+  "Footer": {
+    "copyright": "\u00a9 2026 Hamilton Automobile AG",
+    "poweredBy": "Powered by Beazy",
+    "navigation": "Navigation",
+    "services": "Services",
+    "contact": "Contact",
+    "followUs": "Follow us",
+    "hours": "Opening Hours",
+    "mondayFriday": "Monday - Friday: 9:00 AM - 6:30 PM",
+    "saturday": "Saturday: 10:00 AM - 5:00 PM",
+    "sunday": "Sunday: Closed"
+  },
+  "Home": {
+    "hero": {
+      "overline": "HAMILTON AUTOMOBILE AG",
+      "title": "Don't Dream it, Drive it",
+      "subtitle": "Welcome to Hamilton Automobile AG, your specialist in prestige vehicles in Switzerland. Discover an exclusive selection of exceptional cars, carefully curated for the most discerning automotive enthusiasts.",
+      "cta": "Discover our collection",
+      "ctaContact": "Contact us"
+    },
+    "latestArrivals": {
+      "title": "Latest Arrivals",
+      "subtitle": "Discover the latest vehicles added to our inventory",
+      "viewAll": "View all vehicles"
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Tailored support for every step of your automotive journey",
+      "sale": {
+        "title": "Sales",
+        "description": "Explore our selection of prestige vehicles, thoroughly inspected and certified. Every car in our inventory meets the highest standards of quality and performance."
+      },
+      "consignment": {
+        "title": "Consignment Sales",
+        "description": "Entrust us with the sale of your vehicle. We handle the presentation, marketing, and negotiation to ensure you receive the best possible terms."
+      },
+      "tradeIn": {
+        "title": "Trade-In",
+        "description": "Benefit from a fair and transparent valuation of your current vehicle. Our team provides a competitive trade-in offer to facilitate the acquisition of your next car."
+      },
+      "mandate": {
+        "title": "Special Request",
+        "description": "Looking for a specific model? Give us a search mandate and let our experts scour the European market to find your dream vehicle."
+      },
+      "financing": {
+        "title": "Financing",
+        "description": "Take advantage of flexible and personalised financing solutions tailored to your needs. Leasing, credit, or cash payment \u2013 we find the right option for you."
+      },
+      "learnMore": "Learn more"
+    },
+    "about": {
+      "title": "About Us",
+      "description": "Since 2015, Hamilton Automobile AG has been based in Rennaz, in the heart of the Vaud Riviera in Switzerland. Our passion for exceptional automobiles drives us every day to source the finest vehicles on the European market. Our team of specialists accompanies you with professionalism and transparency, from your first visit to the delivery of your vehicle."
+    },
+    "virtualTour": {
+      "title": "Virtual Showroom Tour",
+      "subtitle": "Explore our exhibition space in an immersive 360\u00b0 experience, as if you were there",
+      "cta": "Start the virtual tour"
+    }
+  },
+  "Vehicles": {
+    "catalog": {
+      "title": "Our Vehicles",
+      "subtitle": "Browse our collection of prestige vehicles",
+      "noVehicles": "No vehicles match your search criteria",
+      "loadMore": "Load more vehicles"
+    },
+    "filters": {
+      "brand": "Brand",
+      "model": "Model",
+      "year": "Year",
+      "yearFrom": "Year from",
+      "yearTo": "Year to",
+      "price": "Price",
+      "priceFrom": "Price from",
+      "priceTo": "Price to",
+      "mileage": "Mileage",
+      "mileageFrom": "Mileage from",
+      "mileageTo": "Mileage to",
+      "fuel": "Fuel type",
+      "transmission": "Transmission",
+      "power": "Power",
+      "color": "Colour",
+      "category": "Category",
+      "bodyType": "Body type",
+      "status": "Availability",
+      "moreFilters": "More filters",
+      "allBrands": "All brands"
+    },
+    "sort": {
+      "newest": "Newest first",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low",
+      "mileageAsc": "Mileage: Low to High",
+      "yearDesc": "Year: Newest"
+    },
+    "status": {
+      "inStock": "In Stock",
+      "reserved": "Reserved",
+      "sold": "Sold",
+      "new": "New"
+    },
+    "fuel": {
+      "petrol": "Petrol",
+      "diesel": "Diesel",
+      "hybrid": "Hybrid",
+      "pluginHybrid": "Plug-in Hybrid",
+      "electric": "Electric"
+    },
+    "transmission": {
+      "manual": "Manual",
+      "automatic": "Automatic",
+      "semiAuto": "Semi-automatic"
+    },
+    "detail": {
+      "specs": "Specifications",
+      "options": "Options & Equipment",
+      "description": "Description",
+      "contactForVehicle": "Contact us about this vehicle",
+      "shareVehicle": "Share this vehicle",
+      "printSheet": "Print vehicle sheet",
+      "virtualTour": "360\u00b0 Virtual Tour",
+      "gallery": "Photo Gallery",
+      "mileage": "Mileage",
+      "year": "Year",
+      "power": "Power",
+      "hp": "hp",
+      "km": "km",
+      "doors": "doors",
+      "seats": "seats",
+      "firstRegistration": "First Registration",
+      "exteriorColor": "Exterior Colour",
+      "interiorColor": "Interior Colour",
+      "interiorMaterial": "Interior Material",
+      "drivetrain": "Drivetrain",
+      "engineSize": "Engine Size",
+      "topSpeed": "Top Speed",
+      "acceleration": "0-100 km/h",
+      "co2": "CO2 Emissions",
+      "consumption": "Fuel Consumption",
+      "negotiable": "Price negotiable",
+      "vatIncluded": "VAT included"
+    },
+    "categories": {
+      "sport": "Sport",
+      "prestige": "Prestige",
+      "suv": "SUV",
+      "berline": "Sedan",
+      "classique": "Classic",
+      "utilitaire": "Utility"
+    }
+  },
+  "Services": {
+    "depotVente": {
+      "title": "Consignment Sales",
+      "subtitle": "Sell your vehicle with complete peace of mind",
+      "description": "Our consignment service allows you to entrust the sale of your vehicle to our experts. We manage the entire process: professional valuation, high-quality photography, listing on our platforms, viewings and negotiations. Your vehicle is displayed in our Rennaz showroom and benefits from our network of qualified clients across Europe.",
+      "heroDescription": "Our consignment service allows you to entrust the sale of your vehicle to our experts. We manage the entire process, from the initial valuation to the final signature, ensuring you the best market conditions.",
+      "section1Title": "Professional valuation",
+      "section1Description": "Every vehicle entrusted to Hamilton Automobile AG undergoes a rigorous evaluation by our experts. We analyse the general condition, service history, and market trends to determine the optimal selling price.",
+      "section2Title": "Premium presentation",
+      "section2Description": "Your vehicle deserves a presentation worthy of its standing. Our team takes professional photographs, writes a detailed technical sheet and highlights every asset of your car.",
+      "section3Title": "Negotiation and sale",
+      "section3Description": "Hamilton Automobile AG manages all interactions with potential buyers: organising viewings, test drives, negotiations and administrative formalities.",
+      "advantages": "Our Advantages",
+      "process": "How it works",
+      "cta": "Contact us for a consignment",
+      "ctaTitle": "Entrust your vehicle",
+      "ctaDescription": "Contact our team to discuss consigning your vehicle. Free, no-obligation estimate.",
+      "ctaButton": "Contact us"
+    },
+    "reprise": {
+      "title": "Trade-In",
+      "subtitle": "We buy your vehicle",
+      "description": "Looking to sell your vehicle quickly? Hamilton Automobile AG offers a trade-in service with transparent valuation and a fair offer based on current market conditions. Simplify the transition to your next vehicle with our professional trade-in service.",
+      "heroDescription": "Looking to change your vehicle? Hamilton Automobile AG offers a professional trade-in service based on a transparent evaluation and competitive offer.",
+      "section1Title": "Transparent evaluation",
+      "section1Description": "Our evaluation process is based on a methodical analysis of your vehicle. Our experts examine the mechanical condition, bodywork and complete service history.",
+      "section2Title": "Competitive offer",
+      "section2Description": "Thanks to our constant monitoring of the prestige car market, we are able to offer you a trade-in price aligned with current market values.",
+      "section3Title": "Simplified acquisition",
+      "section3Description": "The trade-in of your vehicle integrates naturally into the purchase process. The amount is directly deducted from the price of your new vehicle.",
+      "cta": "Get a trade-in estimate",
+      "ctaTitle": "Get a valuation",
+      "ctaDescription": "Contact our team for a free valuation of your vehicle. No obligation, completely confidential.",
+      "ctaButton": "Request a valuation"
+    },
+    "mandat": {
+      "title": "Special Request",
+      "subtitle": "We find your dream car",
+      "description": "Have a specific model in mind that remains elusive? Our team puts its expertise and European network at your service to locate exactly the vehicle you are looking for, in the desired configuration and condition. A bespoke service for the most discerning enthusiasts.",
+      "heroDescription": "Have a specific model in mind that remains elusive? Our team puts its expertise and European network at your service to locate exactly the vehicle you are looking for.",
+      "section1Title": "Defining your criteria",
+      "section1Description": "It all starts with an in-depth discussion to understand your expectations in every detail. Brand, model, engine, colour, equipment, maximum mileage and budget.",
+      "section2Title": "European market search",
+      "section2Description": "With our network of trusted partners across Europe, we access an inventory far larger than the Swiss market to identify vehicles matching your criteria.",
+      "section3Title": "Turnkey delivery",
+      "section3Description": "Once the ideal vehicle is identified, Hamilton Automobile AG handles all the steps: negotiation, technical inspection, import formalities and secure transport.",
+      "cta": "Submit your request",
+      "ctaTitle": "Start a search",
+      "ctaDescription": "Describe your dream vehicle to us. Our team will immediately begin searching for the perfect car for you.",
+      "ctaButton": "Submit your request"
+    },
+    "financement": {
+      "title": "Financing",
+      "subtitle": "Tailored financing solutions",
+      "description": "Hamilton Automobile AG partners with leading Swiss financial institutions to offer you advantageous financing terms. Whether you choose leasing, credit, or cash payment, we work together to find the solution best suited to your plans.",
+      "heroDescription": "Hamilton Automobile AG partners with leading Swiss financial institutions to offer you advantageous financing terms tailored to your project.",
+      "section1Title": "Personalised solutions",
+      "section1Description": "Every automotive project is unique. We analyse your situation to offer the most suitable formula: leasing, classic credit, balloon financing or cash payment.",
+      "section2Title": "Trusted partners",
+      "section2Description": "We work with the most reputable banking institutions in Switzerland. These partnerships allow us to negotiate preferential rates and advantageous terms for you.",
+      "section3Title": "Complete support",
+      "section3Description": "From the initial simulation to the contract signing, our team supports you at every step of the financing process. Complete transparency, no hidden fees.",
+      "options": {
+        "cash": "Cash",
+        "leasing": "Leasing",
+        "credit": "Credit"
+      },
+      "cta": "Discuss financing options",
+      "ctaTitle": "Discuss your financing",
+      "ctaDescription": "Contact us for a personalised simulation. Our team offers you the best financing solutions.",
+      "ctaButton": "Contact us"
+    }
+  },
+  "Contact": {
+    "title": "Contact Us",
+    "subtitle": "Our team is at your complete disposal",
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "vehicleReference": "Vehicle of interest",
+      "selectVehicle": "Select a vehicle (optional)",
+      "privacy": "I accept the privacy policy",
+      "subject": "Subject",
+      "subjectPlaceholder": "Select a subject",
+      "subjectOptions": {
+        "information": "Information request",
+        "testDrive": "Test drive",
+        "consignment": "Consignment",
+        "tradeIn": "Trade-in",
+        "mandate": "Search mandate",
+        "financing": "Financing",
+        "other": "Other"
+      },
+      "submit": "Send",
+      "sending": "Sending...",
+      "success": "Thank you for your message! Our team will get back to you shortly.",
+      "successTitle": "Message sent",
+      "error": "An error occurred. Please try again later."
+    },
+    "info": {
+      "title": "Information",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Opening Hours"
+    }
+  },
+  "Metadata": {
+    "home": {
+      "title": "Hamilton Automobile AG | Luxury Car Dealer in Switzerland",
+      "description": "Hamilton Automobile AG, your specialist in luxury and prestige vehicles in Rennaz, Switzerland. Discover our exclusive selection of exceptional cars, consignment sales, trade-in, and financing services."
+    },
+    "vehicles": {
+      "title": "Our Vehicles | Hamilton Automobile AG",
+      "description": "Browse our collection of prestige vehicles: sports cars, luxury sedans, premium SUVs, and classic cars. All vehicles are thoroughly inspected and certified."
+    },
+    "contact": {
+      "title": "Contact | Hamilton Automobile AG",
+      "description": "Contact Hamilton Automobile AG in Rennaz, Switzerland. Our team of specialists is at your disposal to support you with your automotive project."
+    }
+  }
+}
